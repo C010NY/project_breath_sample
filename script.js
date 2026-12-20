@@ -388,7 +388,7 @@
     clearInterval(timer); clearInterval(breathCountdown);
     updateBreath();
     timer = setInterval(updateBreath, 1000);
-    let sec = 57;
+    let sec = 60;
     document.getElementById("breathCount").textContent = sec;
     breathCountdown = setInterval(() => {
       sec--;
